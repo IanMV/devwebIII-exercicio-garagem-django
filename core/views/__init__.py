@@ -1,2 +1,3 @@
 from .user import UserRegistrationView, UserViewSet
 from .accessories import AcessorioViewSet
+from .color import CorViewSet

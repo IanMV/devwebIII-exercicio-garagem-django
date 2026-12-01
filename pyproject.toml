@@ -1,8 +1,11 @@
 [project]
-name = "livraria"
+name = "garagem-api"
+authors = [
+  { name = "Marco André Mendes", email = "marcoandre@gmail.com" },
+  { name = "Ian Matheus Veiga", email = "ianmatheusv54@gmail.com" },
+]
 version = "1.0.0"
-description = "Uma API REST de uma livraria feita com Django e Django REST Framework."
-authors = [{ name = "Marco André Mendes", email = "marcoandre@gmail.com" }]
+description = "Uma API REST de uma garagem feita com Django e Django REST Framework."
 dependencies = [
   'dj-database-url>=2.1.0',
   'django-cloudinary-storage>=0.3.0',
@@ -46,7 +49,7 @@ post_migrate = "python manage.py graph_models -S -g -o core.png core"
 shell = "python manage.py shell"
 shellp = "python manage.py shell_plus"
 test = "python manage.py test"
-loaddata = "python manage.py loaddata core.json"
+loaddata = "python manage.py loaddata dump.json"
 dumpdata = "python manage.py dumpdata --indent 2"
 cria_api = "python ./scripts/cria_api.py {args}"
 check = "ruff check"
